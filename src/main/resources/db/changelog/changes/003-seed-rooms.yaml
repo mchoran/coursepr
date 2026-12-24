@@ -1,0 +1,38 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-seed-rooms
+      author: coursepr
+      changes:
+        - insert:
+            tableName: rooms
+            columns:
+              - column: { name: name, value: "Альфа" }
+              - column: { name: location, value: "3 этаж, крыло A" }
+              - column: { name: capacity, valueNumeric: 8 }
+              - column: { name: description, value: "Небольшая переговорная для командных встреч" }
+              - column: { name: has_projector, valueBoolean: true }
+              - column: { name: has_whiteboard, valueBoolean: true }
+              - column: { name: has_video_conference, valueBoolean: false }
+              - column: { name: active, valueBoolean: true }
+        - insert:
+            tableName: rooms
+            columns:
+              - column: { name: name, value: "Бета" }
+              - column: { name: location, value: "4 этаж, крыло B" }
+              - column: { name: capacity, valueNumeric: 16 }
+              - column: { name: description, value: "Переговорная с видеосвязью" }
+              - column: { name: has_projector, valueBoolean: true }
+              - column: { name: has_whiteboard, valueBoolean: true }
+              - column: { name: has_video_conference, valueBoolean: true }
+              - column: { name: active, valueBoolean: true }
+        - insert:
+            tableName: rooms
+            columns:
+              - column: { name: name, value: "Гамма" }
+              - column: { name: location, value: "5 этаж, open space" }
+              - column: { name: capacity, valueNumeric: 4 }
+              - column: { name: description, value: "Кабинет для коротких созвонов" }
+              - column: { name: has_projector, valueBoolean: false }
+              - column: { name: has_whiteboard, valueBoolean: true }
+              - column: { name: has_video_conference, valueBoolean: true }
+              - column: { name: active, valueBoolean: true }
