@@ -8,12 +8,12 @@
 
 Приложение разделено на слои:
 
-- `controller` — HTTP API
-- `service` — бизнес-правила
-- `repository` — доступ к PostgreSQL
-- `domain` — JPA-сущности
-- `dto` / `mapper` — контракт API
-- Liquibase — схема и стартовые данные
+- `controller` - HTTP API
+- `service` - бизнес-правила
+- `repository` - доступ к PostgreSQL
+- `domain` - JPA-сущности
+- `dto` / `mapper` - контракт API
+- Liquibase - схема и стартовые данные
 
 Схема БД создаётся только миграциями Liquibase (`ddl-auto: validate`).
 
@@ -135,9 +135,9 @@ GET /api/v1/rooms/available?from=2027-03-10T10:00:00&to=2027-03-10T11:00:00&minC
 
 Файлы лежат в `src/main/resources/db/changelog`:
 
-1. `001-create-rooms.yaml` — таблица комнат
-2. `002-create-bookings.yaml` — таблица бронирований
-3. `003-seed-rooms.yaml` — стартовые комнаты Альфа, Бета, Гамма
+1. `001-create-rooms.yaml` - таблица комнат
+2. `002-create-bookings.yaml` - таблица бронирований
+3. `003-seed-rooms.yaml` - стартовые комнаты Альфа, Бета, Гамма
 
 ## Тесты
 
